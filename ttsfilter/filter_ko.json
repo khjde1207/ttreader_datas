@@ -489,5 +489,357 @@
     "expr": false,
     "to": "엔피씨",
     "tags": "ko_natural_pronunciation"
+  },
+  {
+    "name": "단위 kcal",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*kcal(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "킬로칼로리",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 km/h",
+    "expr": true,
+    "filter": "(?<![\\d.,+−-])([+−-]?(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?)[ \\t\\u00A0\\u202F]*km[ \\t\\u00A0\\u202F]*/[ \\t\\u00A0\\u202F]*h(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "시속 $1킬로미터",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 m/s²",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*m[ \\t\\u00A0\\u202F]*/[ \\t\\u00A0\\u202F]*s(?:²|\\^2)(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "미터 매 초 제곱",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 kWh",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*kWh(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "킬로와트시",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 kHz",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*kHz(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "킬로헤르츠",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 MHz",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*MHz(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "메가헤르츠",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 GHz",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*GHz(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "기가헤르츠",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 m/s",
+    "expr": true,
+    "filter": "(?<![\\d.,+−-])([+−-]?(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?)[ \\t\\u00A0\\u202F]*m[ \\t\\u00A0\\u202F]*/[ \\t\\u00A0\\u202F]*s(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "초당 $1미터",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 kPa",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*kPa(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "킬로파스칼",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 MPa",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*MPa(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "메가파스칼",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 µW",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*[µμ]W(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "마이크로와트",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 mW",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*mW(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "밀리와트",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 kW",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*kW(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "킬로와트",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 MW",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*MW(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "메가와트",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 GW",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*GW(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "기가와트",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 Wh",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*Wh(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "와트시",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 kJ",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*kJ(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "킬로줄",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 mV",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*mV(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "밀리볼트",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 kV",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*kV(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "킬로볼트",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 mA",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*mA(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "밀리암페어",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 kΩ",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*kΩ(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "킬로옴",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 Hz",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*Hz(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "헤르츠",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 nm",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*nm(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "나노미터",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 µm",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*[µμ]m(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "마이크로미터",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 mm",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*mm(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "밀리미터",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 cm",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*cm(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "센티미터",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 km",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*km(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "킬로미터",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 m²",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*m(?:²|\\^2)(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "제곱미터",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 m³",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*m(?:³|\\^3)(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "세제곱미터",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 mg",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*mg(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "밀리그램",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 kg",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*kg(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "킬로그램",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 mL",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*m[Ll](?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "밀리리터",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 Pa",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*Pa(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "파스칼",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 W",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*W(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "와트",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 J",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*J(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "줄",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 V",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*V(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "볼트",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 A",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*A(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "암페어",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 Ω",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*Ω(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "옴",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 m",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*m(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "미터",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 g",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*g(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "그램",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 t",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*t(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "톤",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 L",
+    "expr": true,
+    "filter": "(?<=\\d)[ \\t\\u00A0\\u202F]*L(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "리터",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 °C",
+    "expr": true,
+    "filter": "(?<![\\d.,+−-])([+−-]?(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?)[ \\t\\u00A0\\u202F]*°C(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "섭씨 $1도",
+    "enable": true,
+    "tags": "ko_measurement_units"
+  },
+  {
+    "name": "단위 °F",
+    "expr": true,
+    "filter": "(?<![\\d.,+−-])([+−-]?(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?)[ \\t\\u00A0\\u202F]*°F(?![A-Za-z0-9_µμΩ²³^]|[ \\t\\u00A0\\u202F]*[/·])",
+    "to": "화씨 $1도",
+    "enable": true,
+    "tags": "ko_measurement_units"
   }
 ]
