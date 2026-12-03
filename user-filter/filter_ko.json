@@ -1,0 +1,117 @@
+[
+  {
+    "id": "frodo-honorifics",
+    "title": "호칭·경칭",
+    "description": "Mr., Mrs., Dr., Prof., Jr., Sir, Ph.D. 등 호칭과 경칭의 한국어 TTS 발음을 보정합니다.",
+    "url": "https://khjde1207.github.io/deeplink/?v=2&args=H4sIAAAAAAACA42RMUvDQBiG_0r8pkSSuB9CKATBQrCkW3MZWtrYCm3lUpf2ukiQYlBEVDJ0KSo4WCyi0IL-Gcfm8h-kaWNLjInLDce97_M99_WgAwgsEKEKyOhBCxBoROa-zq45_2XKzh8CZwIi1AB1yElNBAsQ8MrullGWujmpZAq8gjRCNZ02iYCxjLG9DWLYupk_BASBN2Wz8c789ZPNxtAXI5q9xjmLBJfNs6mmF2mT2AnIsCMVqUaC7uM_7FRCVZ1Wf9lF4b85BdK2lqTgxvFHw-DSY86Qn79fsYHnu56QhV4U0IJ-sEePSduKDbDZmTpGfqXL7j98d8Du3rKweULzOj2KG__kuVRcsUGWuIunOAjjilG0TWO_YRo6MTGuRNXh25SfrMvqameTW3b6nGiQk0plqWsKhTrGsqIuDl5ZX-NWtLmoIoFn9r8Bq5f3YxIDAAA",
+    "nickname": "프로도",
+    "date": "2026-12-03",
+    "language": "ko",
+    "filterNames": [
+      "Mr. → 미스터",
+      "Mrs. → 미세스",
+      "Dr. → 닥터",
+      "Prof. → 프로페서(교수님)",
+      "Jr. → 주니어",
+      "Sir → 써",
+      "Ph.D. → 박사"
+    ]
+  },
+  {
+    "id": "frodo-overseas-places",
+    "title": "해외 지역 약어",
+    "description": "USA, N.Y, UK, H.K 등 해외 지역 약어의 한국어 TTS 발음을 보정합니다.",
+    "url": "https://khjde1207.github.io/deeplink/?v=2&args=H4sIAAAAAAACA6tWKlGyUkpT0lFKUbKKrlbKU7JSCg12VHjUNknhzZwFb6ZPeNO1BETO3aKko5SqZFVSVJqqo5SmZKWkYW-jGJ2oW-WoGxWrqWFvFRrsWBMaE6MXHBOj5xgTo1dTGhOjVxwTo5cI4sBlEMI1ocFwYbiopoY9wlQlHbDzMB2SrmSl9Hbqljczd7xZ3vBm-lqlWh2I2_30IsFuf9255c2sqYSc7BdZ4xcToxcJckBeTIxeJYgBFoFwsTkGbjJON4R6Q4JvRuOrrWsJhpo3OAy8YWGQDQssbwgXa3jATMbpBA89iBvezux9s3clVjc46kYl6lbFanrExOjZg6y3B9kEE43Jg9oFNwHTrthaAKa3BSU-AgAA",
+    "nickname": "프로도",
+    "date": "2026-12-03",
+    "language": "ko",
+    "filterNames": [
+      "USA → 유에스에이",
+      "N.Y → 뉴욕",
+      "UK → 영국",
+      "H.K → 홍콩"
+    ]
+  },
+  {
+    "id": "frodo-medical",
+    "title": "의학물 약어",
+    "description": "DNA, CPR, MRI, X-ray의 한국어 TTS 발음을 보정합니다.",
+    "url": "https://khjde1207.github.io/deeplink/?v=2&args=H4sIAAAAAAACA4XOsUrDUBgF4FeJZ0rh5gUuQgjJ0qGlZKree4db24qDoYQK1qaTUooGrJIQHQIZHDp0dOzTuObPOwitIiktzodzvjPFGBxDMPTBxRQBOLy2A4YB-Di8GTAMwWHapydCW3eOda4aps29thP1Ax15gW6Y9l8Ett0rk4SyhLIl5Z9guAQH5W9V-l6uN5ixHeN2fIOe1tXzkuYx3ee0KP5j3Y4fXYzCyB2Fh1hKVlWyoTQ-anatUE-Mr_mrQdkLPX6UxWJ3scZK2RPdWyWktAxlCz9UwtFKnE2UlD0Z_Gr1hcNgy2_-cAWlMaUPR7jWtdo6zas9o1bbM9TsG7V1Ih-_AQAA",
+    "nickname": "프로도",
+    "date": "2026-12-03",
+    "language": "ko",
+    "filterNames": [
+      "DNA",
+      "CPR 심폐소생술",
+      "X-ray → 엑스레이",
+      "MRI → 엠알아이"
+    ]
+  },
+  {
+    "id": "frodo-business",
+    "title": "회사물·경제 용어",
+    "description": "GDP, IPO, ROI, MOA, B2B/B2C, 증시와 통화 표기를 한국어로 읽도록 보정합니다. $50과 50$처럼 금액 앞뒤에 오는 통화 기호도 포함합니다.",
+    "url": "https://khjde1207.github.io/deeplink/?v=2&args=H4sIAAAAAAACA7WX308aWRTH_5W7E2Og4sTdpA_LbkKojIaSynTQNi2XB13RmKaVFfelnSZIqWEr2aBlFtYyLI24SsMmqNhigi_-KTzOPfM_bO7MUEaZGWx0H27C3Jlzvp97ftx7ecWsM15mifEwi4w3-op5wXiZ6QCPlNN_SboFLRneyJBuMh4mznjX136Le5glxsu4fD9_F50ff-kffxpzu3ze6QAvLi8mxGk6MGYDGLM8xqy4jDG7iDGbwJh1u3x9I8ajKcNBihQKaqHDeJhlxsuouzlIN0ijw7z26DRBPqy0m1B8q5ycKs3yMJIgHxZXEqtikA6DIkxJVgyKVTsSKQNySy10oFSzhRHCQaRmG1DJQ7YE8inZrw4DEsJBcW11RRToMGAomLhmwKzYAuWgVNOxHIA4BJU8jVAlT07aILeui8WJa6txUaDDwOLMWHFnLAcmnhMQ7HWUZsoI0lkGyofDgHhOEHkDggKJCQNizQaEpkpugZSzBeEi00j9q6Qcn198gXRD3c1dfFGzDfLpLVKOz6G0AXIJgXQOlfwwOi4yLcaTyyJHB8ZsBGOWFrpICZMYs8t24ZJbUMzDuxocpGxBH4z6EchtyJZUqU5Oth1pog-exzBO-kbnnyd-oj-i_vmYlXKxClKNijvkipudQvBmAyr7cEDTpf6RIu-HNhk3OyXG15dEjg6M2VmM2aleNNYxZpfso6FuNaGYVwsZW6YQH0SqdApbDcgcKScdOEip20OZQnxQfJZYEUN0GI2v9dkzo_Ht-sy-t0YDqLu5g2jFSzVSKCBXdLS7uQPFQkyVMmqmqTRTCCpZslUj9RZSvrSVozaCahnkDgIpQyol8rGMSLpFqjWQOqp06HZOrbCmp1ZLa2AxZtN_Go0t970fJq-q6FPUnJxl6AZWOHQwvzdofu-SOTmzz95kRA9a4VCv-6u-MF6ITv4Si0aSMYwXeosyfW3TImE_UqU6yCWluQGZsoXbB2G_yWOxSrcp5-oPhSN8UMc9L8C7mn4OXfVLi4t-KIZWk4kVt0nDZGQrEPA_xOt9CbK1bysR8D-kGovzvw6I6GbWIjOapbYMki45acz4NY2Z-SsaZjNrjSnO6IViE2opa-9TXECcii-a2bWvkT35kwinc__egl0J_pGVzznlqEkqJdjMWahQAxO2jZW1WIT3T-preFdTc3Xk0q8V-r5LPtWhuqEbuS2EqbFpXZoHh41DMG0cIOX-t43DP_50fvxlzC2MCnSr6D1e2iqcTsi5iJ5WstUgfzcGJbwYL8xFAhgn77iiE-M_etjYmFvsTS648YteKnoObPpAeKxH5EPeWiQkPB4U0SZNIiPfw4e89mSrYoggF9nOk-MsHLRRSHgMcsoIKxTziGw3QOqQ_KFVonXNXgA1XJuTc85IcrlKPpatV8XNCYOr0iYX3P019RxY69znnxidV7AWuc8_GRTRJs0iRfvzYnLGUChnQMpai0zOWIhok5dWYjiw1hnpVxpyQTUDZyW1JCEvGrk70d3cuTuhv3OudJfPO4cx66MXMJ_bh_FInys2psGy9CE25vZpT8k7UXKQgz9P4WMTjsukeURf9aGHVO4laPVDH_ruxIgj9DcT0RcYj1wXrJtumOrPFNABlG66ccMYDSnRqyhfw3RLUemmG9dFudjvNYtTRC72bxoQh3YyI9x2JC72r4ewpyGouRzstsh7x-q42LthLL6qfAPOrcdlbxDH4aDopuvo60nh1Dj1m9aJwwFyCeL2W6Z-zUPzkX9WvwJ8TtF_7Jm2xaH4yD9runWZPrziMvb6P0ttUz5QEgAA",
+    "nickname": "프로도",
+    "date": "2026-12-03",
+    "language": "ko",
+    "filterNames": [
+      "GDP 국내총생산",
+      "IPO기업공개",
+      "ROI 투자수익률",
+      "ROE 자기자본이익률",
+      "PER 주가수익비율",
+      "ESG 환경·사회·투명 경영의 약자",
+      "M&A 인수합병",
+      "ETF 상장지수펀드",
+      "KPI 핵심성과지표",
+      "R&D → 알앤디 ([&→엔]필터가 있다면 그걸 제일 아래로 내려야함)",
+      "B2C",
+      "B2B",
+      "CS → 씨에스",
+      "MOA 합의각서",
+      "KOSPI → 코스피",
+      "KOSDAQ\t→ 코스닥",
+      "NOSDAQ → 나스닥",
+      "FED → 연준",
+      "NYSE → 뉴욕증권거래소",
+      "SPAC → 스팩 (기업인수목적회사)",
+      "R&R → 알앤알 ([&→엔]필터가 있다면 그걸 제일 아래로 내려야함)",
+      "USD → 달러",
+      "KRW → 원",
+      "KRW→ 원 (두번째 KRW은 아래에 둬야됨)",
+      "EUR → 유로",
+      "JPY → 엔",
+      "CNY → 위안",
+      "$→ 달러 (전치형 : $50→50달러)",
+      "$→ 달러 (후치형 : 50$→50달러)",
+      "€ → 유로 (전치형)",
+      "€ → 유로 (후치형)",
+      "¥ → 엔 (전치형)",
+      "¥ → 엔 (후치형)",
+      "£ → 파운드 (전치형)",
+      "£ → 파운드 (후치형)",
+      "₩ → 원 (전치형)",
+      "₩ → 원 (후치형)",
+      "VAT → 부가세"
+    ]
+  },
+  {
+    "id": "frodo-measurements",
+    "title": "측정 단위",
+    "description": "GB, TB, 배럴(bbl), 피트(ft), CC, RPM, pH 표기의 한국어 TTS 발음을 보정합니다.",
+    "url": "https://khjde1207.github.io/deeplink/?v=2&args=H4sIAAAAAAACA53QMU_CUBAH8K9Sb2q1XRwbk4Y2AoMkBDvRvpA-KMRIS9OWBR6Jgy5KokMNDhIdHBg7MGDk27jR1--gFAsxCKLDG-6S9__dXRd8EKEOPNRA1LpggwjRzYg-XjI5GXgwQfTdtslDHURgdb12wOm6J7E5mTQwyWEO-CRhNgln4UUUBnQ4jq8nwEPjM-m8VbFMw2u7pmXafqVtn_ke9PhvjLqNUWXiY6IumfiqHw2n_2EwbjJRGEZP443cPqthGSWveYI07xRJqbv8uSuX9Zk4mC5G3KjVs0jz1YVEkso8Rt3D3rzJ6TrW7XTtNGpXXlGYlsvQt5c46CvK2gzS0Z5mCJ2MUEYcK4mKQqpVolQ5Vlr1v2gajGgw2oUuFQu_QaVigbiORUqO9aN134-DKR08_2FTJ7-OiombEcqG0EGck59TaUXebwfc6qx0cEeHY_r6sJVEvQ9W5jFRKAMAAA",
+    "nickname": "프로도",
+    "date": "2026-12-03",
+    "language": "ko",
+    "filterNames": [
+      "단위 GB",
+      "단위 TB",
+      "단위 bbl 배럴",
+      "단위 Ft 피트",
+      "단위 CC or 커플CC",
+      "RPM",
+      "단위 pH"
+    ]
+  }
+]
