@@ -43,5 +43,32 @@
     "nickname": "프로도",
     "date": "2026-12-03",
     "language": "ko"
+  },
+  {
+    "id": "reported-number-ranges",
+    "title": "숫자 범위",
+    "description": "10%~20%, 10만~20만 골드, 1,000~2,000처럼 물결표로 연결된 숫자 범위를 A에서 B로 읽습니다.",
+    "url": "https://khjde1207.github.io/deeplink/?v=2&args=H4sIAAAAAAAC_91Sy07CUBD9lXqDSYuV-FjZmDS6dueyt24UWWBZEFxxMMQUUwMxRIkYKcXEKAZZNA2QLuBnXPYO8Re8VTf-gquZc-bMmUxmqqzCDHbKdHbCDKvKShKR905BWxFRh3xX-bi6Vfao2ybXV_alLs-MSvk8r8smg6mqubtibazv6DlbS6O9ppqG_p1Vt2taViLOcz8VzZRoefNA_QkN6xDNsRiMQU0_CV0koU-9DsTQE69jiCdPRG8oOjh24DgoFuCcYVWWW6D7KajXBnU7oIkHMXNB_TnoeQ7RcFND0OUE5MageIrlYwsikrpRQ-ridBKSmfQJXkCjBUQYIomv4aCAA83UrCPODzkvc16ys9bF5yKw_1D_cWd51_QPMpu_h85sSaYgGTGriztfDBZJ1GI1u_YFL_TM8DACAAA",
+    "nickname": "프로도",
+    "date": "2026-12-05",
+    "language": "ko"
+  },
+  {
+    "id": "reported-broadcast",
+    "title": "방송·음악 용어",
+    "description": "BGM, CF, DJ, R&B, MP3, WAV 등 방송과 음악에 쓰이는 용어의 한국어 TTS 발음을 보정합니다.",
+    "url": "https://khjde1207.github.io/deeplink/?v=2&args=H4sIAAAAAAAC_42VUU_aUBTHv0rXB4OLkCX6MrLEQBkLKKNxRpfd3gcUNLohRLvNzGuCS2OMksxMGlimBDc2NPGBOTJZwtM-io_c2--w0xYEZ2-75Lbktuf8f-eennPYElUxKC6JY2JaDKItcQ124ScJ4Xr3o0B_a6xRYOUavM2IQXX9dWYMTIOib_LRPZTyvwv5X-BR32QQHMjCcpaEl7OwHbwCP1N9WGcZ9t3LIqtqAm2es91TetERt8ds8JSclF1ZaOolRgFF8f-5ui58EfAkwMGH5HN5IufyTnDWKbCTllE86cHvUuOe1PiqG5WAuEUGY3AZkGvHHmQp6pVZKUoWl4gES1ECUbgcj1g6Y-VDo6RxQXLECyRHSD5NZFgAiXBARqlDSyUuJRL3okTiJL1KIrCAEOdQAGGnjgtKSF6ghESyiyQBCyASL2_lGqSOS0nOznphwITkVJUkVdURUKkbB01YXMbMSNhqNaYXmV6HRvGhEdizcgkbumZozW6zILDqHj2o0_OW0L1qd3-0BSs9HXDSaLVCT48F-r5Fa3Wmdwz9bNQx6H5topl1jARFUfH9kd4vCi9gp_Lth8QNPppJqQErfCgMdlmhjR13dnQJo8cZjEIpjGZVDJ_FgTusxanm9Vy6z9Xg-PSowPbr7mg5j62jJ3MYRdJc9C05Z3psbUMNWN_spA12xn5b8LFyk33tdH-eeiQ_toLR0zWMnm24JOBGl1__8rhdNeWama2jJv1-4QJ-4H8I7EQWm1kYHxCt54NeGJbicSeGuMaH_4ZOuEFtHQ4xJtl_RY09c5bu3CEqygLYwL0_PIYMnSXnQ3P2IT6fgSVtFx0k0fxbu0rn3uCB9rAHpyOmQ1KvMIu0-knw0YsW2z1kB3VoVp390gUYCeZ8q9QFo1iEJh51opt9Mv3KjkBaHIrAluWXZiL0vDdONDPSxjdeX9zMMNOFxLKpTbICN8chdlvrHzLe_gttYP4eQggAAA",
+    "nickname": "프로도",
+    "date": "2026-12-05",
+    "language": "ko"
+  },
+  {
+    "id": "reported-game",
+    "title": "게임 용어",
+    "description": "EXP, NPC, MMORPG, Lv., HP, MP 등 게임에 쓰이는 약어와 능력치 표기의 한국어 TTS 발음을 보정합니다.",
+    "url": "https://khjde1207.github.io/deeplink/?v=2&args=H4sIAAAAAAAC_41XW08bRxT-K84-kQiiSOlLrVSWhc2ygrVXvkE6XkUJFxcVw8oYlzQTKQ8IJeBIoTFgJQ5yFNqAhBTkEtWR6J_po3f2P-TMjgfG9KwXiTEse-b7zm2-M36mVbWotqiNavNalDzTVuApOWtF_tv6I9Lr_OsdNNm3Jrxd0KLVyvrCKJhGtZHYg1vk8djv8bGf7dsjsShsoAsbDk1uOPB49Qr2cXQVp-Q_19nhpvZ8VNClrPEwAjChK84cTTlzGAE7aHiNC9Y4xgmy2awfj7fddf869Rr1CDt4w7aPhrLCJoQJgUAI4_E4QvjhHCUEeCCxb8MmTigfUUIfAiGcsESEYOM1NnkuwgOEtMI2uuis0QlnDU_rdTSE2ipYfqiNC7dbBwfhjzBa2EKdmkOtmgULbZlrcAivns49FF36d9vbORuaWuDk5rS0Wn1Kdf-jWLybhpWD9RAWLcHHKqwqrKf8HwMWg6_RHpdeIK7mDVGcVpvtbQa1gZKfvEHXl2h-Ca2JAoJQFTI-lcgd26uHURUytFahhQpGpYIgVKaZzlh6v-3a_Kd5BMa8XT6_CCuH2EzL5dWKU6Km_wtvQQQZcSYxPS4CbzQYSI2vBEMDhw10fnmOJpZRRVFxsOYzRdyfX4B3YVS6SUtlqpfR-CQCQnKZ3aFJVYh4Rnk6MwG5DElhX0Mg9JsJCEnM28RybJJds_EUhkiHu3PE9ne9vVZkuhbxdlu97pn79sh3IuK2X7qd46FtRKaXbVKo2XAkYyRSLFbtOyOxn8i9sR-vfPBRIgFjIScOi3f4vwFXLD7hUZFc1SaZCjA8kbp0GDDEEslZUaytN-zwlH26wCB5wpILNpndUCDVHdgs0YV6uF8uWOcEQ40_tolesomxpKBemiOQRion29fd_hODBCiSWvHjVxyV5pjuGH3IzrnbRiGhUD7sIKQ0R8sTl172vp4GoMoiQQ4GHL3cgQBP56dE3fdfsXfnGCpvrPy6TaZ-VUsvzbEi5ab6s-hrr3MS4CuvE_d1AFXdgbbVhKj-2QnbD0qtbKuJRbUBlB0I8IyRldn1mi0MdeY3UTBI8UBqhTkCOWnJOwgfG9-aN7gJTFr0F4dOOgG3DxUHm0CSsH0DKtOiZYeagqovIZTc_8G-evaVQ5k8gcRGoi_MfBCDziHpMxJK0hQ77AY1I9qxfgxKyd7X3bdYPawZpRUHTbG-McXscF-fuV-6YbPD7yCz7MsIpuQKCMKVnJWH_2CX7bTgxjqcrK-AUg3Q0l8BYQc4rRspEd7HVu-fLvvQDR8U6VWhknxQPBqz70iNQ-7cKip2dOKZlJHS5VckuPkNj5cfJH72YZD4oirFlXsDhyuGf2MSsCq9_fw7JkhzEq0NAAA",
+    "nickname": "프로도",
+    "date": "2026-12-05",
+    "language": "ko"
   }
 ]
