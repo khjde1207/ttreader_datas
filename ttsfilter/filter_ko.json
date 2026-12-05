@@ -171,10 +171,10 @@
     "tags": "ko_natural_pronunciation"
   },
   {
-    "filter": "ㅉㅉ",
+    "filter": "ㅉㅉ+",
     "enable": true,
     "name": "ㅉㅉ",
-    "expr": false,
+    "expr": true,
     "to": "쯔쯔,",
     "tags": "ko_natural_pronunciation"
   },
@@ -211,6 +211,14 @@
     "tags": "ko_natural_pronunciation"
   },
   {
+    "filter": "ㅎㄷㄷ+",
+    "enable": true,
+    "name": "ㅎㄷㄷ",
+    "expr": true,
+    "to": "후덜덜,",
+    "tags": "ko_natural_pronunciation"
+  },
+  {
     "filter": "ㅎㄷ",
     "enable": true,
     "name": "ㅎㄷ",
@@ -232,14 +240,6 @@
     "name": "ㄹㅇ",
     "expr": false,
     "to": "리얼,",
-    "tags": "ko_natural_pronunciation"
-  },
-  {
-    "filter": "ㅎㄷㄷ",
-    "enable": true,
-    "name": "ㅎㄷㄷ",
-    "expr": false,
-    "to": "후덜덜,",
     "tags": "ko_natural_pronunciation"
   },
   {
@@ -267,10 +267,10 @@
     "tags": "ko_natural_pronunciation"
   },
   {
-    "filter": "ㄴㄴ",
+    "filter": "ㄴㄴ+",
     "enable": true,
     "name": "ㄴㄴ",
-    "expr": false,
+    "expr": true,
     "to": "노노,",
     "tags": "ko_natural_pronunciation"
   },

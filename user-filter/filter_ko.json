@@ -70,5 +70,14 @@
     "nickname": "프로도",
     "date": "2026-12-05",
     "language": "ko"
+  },
+  {
+    "id": "frodo-korean-chat-abbreviations",
+    "title": "한국어 채팅 줄임말",
+    "description": "ㅊㅋ, ㅎㅇㅌ, ㅇㄱㄹㅇ 등 채팅 줄임말 25개를 한국어 TTS로 읽기 쉽게 바꿉니다.",
+    "url": "https://khjde1207.github.io/deeplink/?v=2&args=H4sIAAAAAAAC_42V307bMBTGX6XyLZF231eBXiANuEFcbOUKIYWQ0lIstNGGdVsrIlGJP-qFA6gh0vYy613svMOOnRzXLJ6DZKmN9cuX48_fsY9Il7TJLvHIR9LePCIH8LQKk1WvB1M7pL27vf95xwPAmJZv5OyLCBYteNqDJ770-WjKb37nT5Qce4bM0C4z1DKxYAvPKdPrr3oXdRmcljJiMi-CuddYzbsW1SgTplYZNa1kXhn_OnGv6WQVZpY1VdNShT8yfnvvVgnAhQ_qJ2j9ObtqcTYWs5dSt_vpUMsGm8quoLOB4gps8H1o931o-L6MimjybsOMkv7166I5BPKVDP6olUL1ecJ4PBARtWYDaaz0Le_2VI0wqSydcBbx5SBnvuVDa1o7-4Z3-PKEu5ZnlGdh3SIJ4IZpxiEIyx2Aq1tdVTcsNQ4Bs2QVwQOsGVk14-7E89L-6xfxMK4HTQJYsmYcggMYpeCdD6MuKAEtiIy7yWHv09JXNoVt56OZvev7RgIN0lHtpVogVeLFd9lBBbUcKchV4ibpED-FUSYui2HUrZCA7l9k3H2XYLvkqS--LcRPamtEWWxfB80g3VmT5y-MFqYtosXJAoY9cBVtJM7g3Qkpu0TEU84saVYEJkQxzdfJuSwpTMpOUTmlfPYrf47t10yFm7le8w03jt4BdbeIH-P_XEHro8okHeKpPvSpDyeORTZdG1MyXtPJZ7vZcLqLL86tKp3jv1e5r7VLCAAA",
+    "nickname": "프로도",
+    "date": "2026-12-05",
+    "language": "ko"
   }
 ]
