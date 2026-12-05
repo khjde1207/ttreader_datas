@@ -109,9 +109,17 @@
   {
     "filter": "([0-9]+)/([0-9]+)",
     "enable": true,
-    "name": "분지",
+    "name": "분의",
     "expr": true,
-    "to": "$2분지$1",
+    "to": "$2분의 $1",
+    "tags": "ko_symbol_pronunciation"
+  },
+  {
+    "filter": "(?<![A-Za-z])[Vv][Ss]\\.?(?![A-Za-z])",
+    "enable": true,
+    "name": "vs → 대",
+    "expr": true,
+    "to": " 대 ",
     "tags": "ko_symbol_pronunciation"
   },
   {
