@@ -4,7 +4,7 @@
     "title": "호칭·경칭",
     "description": "Mr., Mrs., Dr., Prof., Jr., Sir, Ph.D. 등 호칭과 경칭의 한국어 TTS 발음을 보정합니다.",
     "url": "https://khjde1207.github.io/deeplink/?v=2&args=H4sIAAAAAAACA42RMUvDQBiG_0r8pkSSuB9CKATBQrCkW3MZWtrYCm3lUpf2ukiQYlBEVDJ0KSo4WCyi0IL-Gcfm8h-kaWNLjInLDce97_M99_WgAwgsEKEKyOhBCxBoROa-zq45_2XKzh8CZwIi1AB1yElNBAsQ8MrullGWujmpZAq8gjRCNZ02iYCxjLG9DWLYupk_BASBN2Wz8c789ZPNxtAXI5q9xjmLBJfNs6mmF2mT2AnIsCMVqUaC7uM_7FRCVZ1Wf9lF4b85BdK2lqTgxvFHw-DSY86Qn79fsYHnu56QhV4U0IJ-sEePSduKDbDZmTpGfqXL7j98d8Du3rKweULzOj2KG__kuVRcsUGWuIunOAjjilG0TWO_YRo6MTGuRNXh25SfrMvqameTW3b6nGiQk0plqWsKhTrGsqIuDl5ZX-NWtLmoIoFn9r8Bq5f3YxIDAAA",
-    "nickname": "프로도",
+    "nickname": "리뷰어",
     "date": "2026-12-03",
     "language": "ko"
   },
@@ -13,7 +13,7 @@
     "title": "해외 지역 약어",
     "description": "USA, N.Y, UK, H.K 등 해외 지역 약어의 한국어 TTS 발음을 보정합니다.",
     "url": "https://khjde1207.github.io/deeplink/?v=2&args=H4sIAAAAAAACA6tWKlGyUkpT0lFKUbKKrlbKU7JSCg12VHjUNknhzZwFb6ZPeNO1BETO3aKko5SqZFVSVJqqo5SmZKWkYW-jGJ2oW-WoGxWrqWFvFRrsWBMaE6MXHBOj5xgTo1dTGhOjVxwTo5cI4sBlEMI1ocFwYbiopoY9wlQlHbDzMB2SrmSl9Hbqljczd7xZ3vBm-lqlWh2I2_30IsFuf9255c2sqYSc7BdZ4xcToxcJckBeTIxeJYgBFoFwsTkGbjJON4R6Q4JvRuOrrWsJhpo3OAy8YWGQDQssbwgXa3jATMbpBA89iBvezux9s3clVjc46kYl6lbFanrExOjZg6y3B9kEE43Jg9oFNwHTrthaAKa3BSU-AgAA",
-    "nickname": "프로도",
+    "nickname": "리뷰어",
     "date": "2026-12-03",
     "language": "ko"
   },
@@ -22,7 +22,7 @@
     "title": "의학물 약어",
     "description": "DNA, CPR, MRI, X-ray의 한국어 TTS 발음을 보정합니다.",
     "url": "https://khjde1207.github.io/deeplink/?v=2&args=H4sIAAAAAAACA4XOsUrDUBgF4FeJZ0rh5gUuQgjJ0qGlZKree4db24qDoYQK1qaTUooGrJIQHQIZHDp0dOzTuObPOwitIiktzodzvjPFGBxDMPTBxRQBOLy2A4YB-Di8GTAMwWHapydCW3eOda4aps29thP1Ax15gW6Y9l8Ett0rk4SyhLIl5Z9guAQH5W9V-l6uN5ixHeN2fIOe1tXzkuYx3ee0KP5j3Y4fXYzCyB2Fh1hKVlWyoTQ-anatUE-Mr_mrQdkLPX6UxWJ3scZK2RPdWyWktAxlCz9UwtFKnE2UlD0Z_Gr1hcNgy2_-cAWlMaUPR7jWtdo6zas9o1bbM9TsG7V1Ih-_AQAA",
-    "nickname": "프로도",
+    "nickname": "리뷰어",
     "date": "2026-12-03",
     "language": "ko"
   },
@@ -31,7 +31,7 @@
     "title": "회사물·경제 용어",
     "description": "GDP, IPO, ROI, MOA, B2B/B2C, 증시와 통화 표기를 한국어로 읽도록 보정합니다. $50과 50$처럼 금액 앞뒤에 오는 통화 기호도 포함합니다.",
     "url": "https://khjde1207.github.io/deeplink/?v=2&args=H4sIAAAAAAACA7WX308aWRTH_5W7E2Og4sTdpA_LbkKojIaSynTQNi2XB13RmKaVFfelnSZIqWEr2aBlFtYyLI24SsMmqNhigi_-KTzOPfM_bO7MUEaZGWx0H27C3Jlzvp97ftx7ecWsM15mifEwi4w3-op5wXiZ6QCPlNN_SboFLRneyJBuMh4mznjX136Le5glxsu4fD9_F50ff-kffxpzu3ze6QAvLi8mxGk6MGYDGLM8xqy4jDG7iDGbwJh1u3x9I8ajKcNBihQKaqHDeJhlxsuouzlIN0ijw7z26DRBPqy0m1B8q5ycKs3yMJIgHxZXEqtikA6DIkxJVgyKVTsSKQNySy10oFSzhRHCQaRmG1DJQ7YE8inZrw4DEsJBcW11RRToMGAomLhmwKzYAuWgVNOxHIA4BJU8jVAlT07aILeui8WJa6txUaDDwOLMWHFnLAcmnhMQ7HWUZsoI0lkGyofDgHhOEHkDggKJCQNizQaEpkpugZSzBeEi00j9q6Qcn198gXRD3c1dfFGzDfLpLVKOz6G0AXIJgXQOlfwwOi4yLcaTyyJHB8ZsBGOWFrpICZMYs8t24ZJbUMzDuxocpGxBH4z6EchtyJZUqU5Oth1pog-exzBO-kbnnyd-oj-i_vmYlXKxClKNijvkipudQvBmAyr7cEDTpf6RIu-HNhk3OyXG15dEjg6M2VmM2aleNNYxZpfso6FuNaGYVwsZW6YQH0SqdApbDcgcKScdOEip20OZQnxQfJZYEUN0GI2v9dkzo_Ht-sy-t0YDqLu5g2jFSzVSKCBXdLS7uQPFQkyVMmqmqTRTCCpZslUj9RZSvrSVozaCahnkDgIpQyol8rGMSLpFqjWQOqp06HZOrbCmp1ZLa2AxZtN_Go0t970fJq-q6FPUnJxl6AZWOHQwvzdofu-SOTmzz95kRA9a4VCv-6u-MF6ITv4Si0aSMYwXeosyfW3TImE_UqU6yCWluQGZsoXbB2G_yWOxSrcp5-oPhSN8UMc9L8C7mn4OXfVLi4t-KIZWk4kVt0nDZGQrEPA_xOt9CbK1bysR8D-kGovzvw6I6GbWIjOapbYMki45acz4NY2Z-SsaZjNrjSnO6IViE2opa-9TXECcii-a2bWvkT35kwinc__egl0J_pGVzznlqEkqJdjMWahQAxO2jZW1WIT3T-preFdTc3Xk0q8V-r5LPtWhuqEbuS2EqbFpXZoHh41DMG0cIOX-t43DP_50fvxlzC2MCnSr6D1e2iqcTsi5iJ5WstUgfzcGJbwYL8xFAhgn77iiE-M_etjYmFvsTS648YteKnoObPpAeKxH5EPeWiQkPB4U0SZNIiPfw4e89mSrYoggF9nOk-MsHLRRSHgMcsoIKxTziGw3QOqQ_KFVonXNXgA1XJuTc85IcrlKPpatV8XNCYOr0iYX3P019RxY69znnxidV7AWuc8_GRTRJs0iRfvzYnLGUChnQMpai0zOWIhok5dWYjiw1hnpVxpyQTUDZyW1JCEvGrk70d3cuTuhv3OudJfPO4cx66MXMJ_bh_FInys2psGy9CE25vZpT8k7UXKQgz9P4WMTjsukeURf9aGHVO4laPVDH_ruxIgj9DcT0RcYj1wXrJtumOrPFNABlG66ccMYDSnRqyhfw3RLUemmG9dFudjvNYtTRC72bxoQh3YyI9x2JC72r4ewpyGouRzstsh7x-q42LthLL6qfAPOrcdlbxDH4aDopuvo60nh1Dj1m9aJwwFyCeL2W6Z-zUPzkX9WvwJ8TtF_7Jm2xaH4yD9runWZPrziMvb6P0ttUz5QEgAA",
-    "nickname": "프로도",
+    "nickname": "리뷰어",
     "date": "2026-12-03",
     "language": "ko"
   },
@@ -40,7 +40,7 @@
     "title": "측정 단위",
     "description": "GB, TB, 배럴(bbl), 피트(ft), CC, RPM, pH 표기의 한국어 TTS 발음을 보정합니다.",
     "url": "https://khjde1207.github.io/deeplink/?v=2&args=H4sIAAAAAAACA53QMU_CUBAH8K9Sb2q1XRwbk4Y2AoMkBDvRvpA-KMRIS9OWBR6Jgy5KokMNDhIdHBg7MGDk27jR1--gFAsxCKLDG-6S9__dXRd8EKEOPNRA1LpggwjRzYg-XjI5GXgwQfTdtslDHURgdb12wOm6J7E5mTQwyWEO-CRhNgln4UUUBnQ4jq8nwEPjM-m8VbFMw2u7pmXafqVtn_ke9PhvjLqNUWXiY6IumfiqHw2n_2EwbjJRGEZP443cPqthGSWveYI07xRJqbv8uSuX9Zk4mC5G3KjVs0jz1YVEkso8Rt3D3rzJ6TrW7XTtNGpXXlGYlsvQt5c46CvK2gzS0Z5mCJ2MUEYcK4mKQqpVolQ5Vlr1v2gajGgw2oUuFQu_QaVigbiORUqO9aN134-DKR08_2FTJ7-OiombEcqG0EGck59TaUXebwfc6qx0cEeHY_r6sJVEvQ9W5jFRKAMAAA",
-    "nickname": "프로도",
+    "nickname": "리뷰어",
     "date": "2026-12-03",
     "language": "ko"
   },
@@ -49,7 +49,7 @@
     "title": "숫자 범위",
     "description": "10%~20%, 10만~20만 골드, 1,000~2,000처럼 물결표로 연결된 숫자 범위를 A에서 B로 읽습니다.",
     "url": "https://khjde1207.github.io/deeplink/?v=2&args=H4sIAAAAAAAC_91Sy07CUBD9lXqDSYuV-FjZmDS6dueyt24UWWBZEFxxMMQUUwMxRIkYKcXEKAZZNA2QLuBnXPYO8Re8VTf-gquZc-bMmUxmqqzCDHbKdHbCDKvKShKR905BWxFRh3xX-bi6Vfao2ybXV_alLs-MSvk8r8smg6mqubtibazv6DlbS6O9ppqG_p1Vt2taViLOcz8VzZRoefNA_QkN6xDNsRiMQU0_CV0koU-9DsTQE69jiCdPRG8oOjh24DgoFuCcYVWWW6D7KajXBnU7oIkHMXNB_TnoeQ7RcFND0OUE5MageIrlYwsikrpRQ-ridBKSmfQJXkCjBUQYIomv4aCAA83UrCPODzkvc16ys9bF5yKw_1D_cWd51_QPMpu_h85sSaYgGTGriztfDBZJ1GI1u_YFL_TM8DACAAA",
-    "nickname": "프로도",
+    "nickname": "리뷰어",
     "date": "2026-12-05",
     "language": "ko"
   },
@@ -58,7 +58,7 @@
     "title": "방송·음악 용어",
     "description": "BGM, CF, DJ, R&B, MP3, WAV 등 방송과 음악에 쓰이는 용어의 한국어 TTS 발음을 보정합니다.",
     "url": "https://khjde1207.github.io/deeplink/?v=2&args=H4sIAAAAAAAC_42VUU_aUBTHv0rXB4OLkCX6MrLEQBkLKKNxRpfd3gcUNLohRLvNzGuCS2OMksxMGlimBDc2NPGBOTJZwtM-io_c2--w0xYEZ2-75Lbktuf8f-eennPYElUxKC6JY2JaDKItcQ124ScJ4Xr3o0B_a6xRYOUavM2IQXX9dWYMTIOib_LRPZTyvwv5X-BR32QQHMjCcpaEl7OwHbwCP1N9WGcZ9t3LIqtqAm2es91TetERt8ds8JSclF1ZaOolRgFF8f-5ui58EfAkwMGH5HN5IufyTnDWKbCTllE86cHvUuOe1PiqG5WAuEUGY3AZkGvHHmQp6pVZKUoWl4gES1ECUbgcj1g6Y-VDo6RxQXLECyRHSD5NZFgAiXBARqlDSyUuJRL3okTiJL1KIrCAEOdQAGGnjgtKSF6ghESyiyQBCyASL2_lGqSOS0nOznphwITkVJUkVdURUKkbB01YXMbMSNhqNaYXmV6HRvGhEdizcgkbumZozW6zILDqHj2o0_OW0L1qd3-0BSs9HXDSaLVCT48F-r5Fa3Wmdwz9bNQx6H5topl1jARFUfH9kd4vCi9gp_Lth8QNPppJqQErfCgMdlmhjR13dnQJo8cZjEIpjGZVDJ_FgTusxanm9Vy6z9Xg-PSowPbr7mg5j62jJ3MYRdJc9C05Z3psbUMNWN_spA12xn5b8LFyk33tdH-eeiQ_toLR0zWMnm24JOBGl1__8rhdNeWama2jJv1-4QJ-4H8I7EQWm1kYHxCt54NeGJbicSeGuMaH_4ZOuEFtHQ4xJtl_RY09c5bu3CEqygLYwL0_PIYMnSXnQ3P2IT6fgSVtFx0k0fxbu0rn3uCB9rAHpyOmQ1KvMIu0-knw0YsW2z1kB3VoVp390gUYCeZ8q9QFo1iEJh51opt9Mv3KjkBaHIrAluWXZiL0vDdONDPSxjdeX9zMMNOFxLKpTbICN8chdlvrHzLe_gttYP4eQggAAA",
-    "nickname": "프로도",
+    "nickname": "리뷰어",
     "date": "2026-12-05",
     "language": "ko"
   },
@@ -67,7 +67,7 @@
     "title": "게임 용어",
     "description": "EXP, NPC, MMORPG, Lv., HP, MP 등 게임에 쓰이는 약어와 능력치 표기의 한국어 TTS 발음을 보정합니다.",
     "url": "https://khjde1207.github.io/deeplink/?v=2&args=H4sIAAAAAAAC_41XW08bRxT-K84-kQiiSOlLrVSWhc2ygrVXvkE6XkUJFxcVw8oYlzQTKQ8IJeBIoTFgJQ5yFNqAhBTkEtWR6J_po3f2P-TMjgfG9KwXiTEse-b7zm2-M36mVbWotqiNavNalDzTVuApOWtF_tv6I9Lr_OsdNNm3Jrxd0KLVyvrCKJhGtZHYg1vk8djv8bGf7dsjsShsoAsbDk1uOPB49Qr2cXQVp-Q_19nhpvZ8VNClrPEwAjChK84cTTlzGAE7aHiNC9Y4xgmy2awfj7fddf869Rr1CDt4w7aPhrLCJoQJgUAI4_E4QvjhHCUEeCCxb8MmTigfUUIfAiGcsESEYOM1NnkuwgOEtMI2uuis0QlnDU_rdTSE2ipYfqiNC7dbBwfhjzBa2EKdmkOtmgULbZlrcAivns49FF36d9vbORuaWuDk5rS0Wn1Kdf-jWLybhpWD9RAWLcHHKqwqrKf8HwMWg6_RHpdeIK7mDVGcVpvtbQa1gZKfvEHXl2h-Ca2JAoJQFTI-lcgd26uHURUytFahhQpGpYIgVKaZzlh6v-3a_Kd5BMa8XT6_CCuH2EzL5dWKU6Km_wtvQQQZcSYxPS4CbzQYSI2vBEMDhw10fnmOJpZRRVFxsOYzRdyfX4B3YVS6SUtlqpfR-CQCQnKZ3aFJVYh4Rnk6MwG5DElhX0Mg9JsJCEnM28RybJJds_EUhkiHu3PE9ne9vVZkuhbxdlu97pn79sh3IuK2X7qd46FtRKaXbVKo2XAkYyRSLFbtOyOxn8i9sR-vfPBRIgFjIScOi3f4vwFXLD7hUZFc1SaZCjA8kbp0GDDEEslZUaytN-zwlH26wCB5wpILNpndUCDVHdgs0YV6uF8uWOcEQ40_tolesomxpKBemiOQRion29fd_hODBCiSWvHjVxyV5pjuGH3IzrnbRiGhUD7sIKQ0R8sTl172vp4GoMoiQQ4GHL3cgQBP56dE3fdfsXfnGCpvrPy6TaZ-VUsvzbEi5ab6s-hrr3MS4CuvE_d1AFXdgbbVhKj-2QnbD0qtbKuJRbUBlB0I8IyRldn1mi0MdeY3UTBI8UBqhTkCOWnJOwgfG9-aN7gJTFr0F4dOOgG3DxUHm0CSsH0DKtOiZYeagqovIZTc_8G-evaVQ5k8gcRGoi_MfBCDziHpMxJK0hQ77AY1I9qxfgxKyd7X3bdYPawZpRUHTbG-McXscF-fuV-6YbPD7yCz7MsIpuQKCMKVnJWH_2CX7bTgxjqcrK-AUg3Q0l8BYQc4rRspEd7HVu-fLvvQDR8U6VWhknxQPBqz70iNQ-7cKip2dOKZlJHS5VckuPkNj5cfJH72YZD4oirFlXsDhyuGf2MSsCq9_fw7JkhzEq0NAAA",
-    "nickname": "프로도",
+    "nickname": "리뷰어",
     "date": "2026-12-05",
     "language": "ko"
   },
@@ -76,7 +76,7 @@
     "title": "한국어 채팅 줄임말",
     "description": "ㅊㅋ, ㅎㅇㅌ, ㅇㄱㄹㅇ 등 채팅 줄임말 25개를 한국어 TTS로 읽기 쉽게 바꿉니다.",
     "url": "https://khjde1207.github.io/deeplink/?v=2&args=H4sIAAAAAAAC_42V307bMBTGX6XyLZF231eBXiANuEFcbOUKIYWQ0lIstNGGdVsrIlGJP-qFA6gh0vYy613svMOOnRzXLJ6DZKmN9cuX48_fsY9Il7TJLvHIR9LePCIH8LQKk1WvB1M7pL27vf95xwPAmJZv5OyLCBYteNqDJ770-WjKb37nT5Qce4bM0C4z1DKxYAvPKdPrr3oXdRmcljJiMi-CuddYzbsW1SgTplYZNa1kXhn_OnGv6WQVZpY1VdNShT8yfnvvVgnAhQ_qJ2j9ObtqcTYWs5dSt_vpUMsGm8quoLOB4gps8H1o931o-L6MimjybsOMkv7166I5BPKVDP6olUL1ecJ4PBARtWYDaaz0Le_2VI0wqSydcBbx5SBnvuVDa1o7-4Z3-PKEu5ZnlGdh3SIJ4IZpxiEIyx2Aq1tdVTcsNQ4Bs2QVwQOsGVk14-7E89L-6xfxMK4HTQJYsmYcggMYpeCdD6MuKAEtiIy7yWHv09JXNoVt56OZvev7RgIN0lHtpVogVeLFd9lBBbUcKchV4ibpED-FUSYui2HUrZCA7l9k3H2XYLvkqS--LcRPamtEWWxfB80g3VmT5y-MFqYtosXJAoY9cBVtJM7g3Qkpu0TEU84saVYEJkQxzdfJuSwpTMpOUTmlfPYrf47t10yFm7le8w03jt4BdbeIH-P_XEHro8okHeKpPvSpDyeORTZdG1MyXtPJZ7vZcLqLL86tKp3jv1e5r7VLCAAA",
-    "nickname": "프로도",
+    "nickname": "리뷰어",
     "date": "2026-12-05",
     "language": "ko"
   }
