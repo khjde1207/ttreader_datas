@@ -1,5 +1,8 @@
 {
   "version": 1,
+  "subsetLabels": {
+    "korean": "한국어"
+  },
   "fonts": [
     {
       "id": "60‘S스트라이프체",

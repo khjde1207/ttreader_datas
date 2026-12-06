@@ -130,9 +130,15 @@ async function main(): Promise<void> {
     console.log(`[generated] ${relative(root, join(directory, 'sample.png'))}`);
   }
 
+  const catalogPath = join(root, 'catalog.json');
+  const previousCatalog = await readFile(catalogPath, 'utf8').catch((error) => {
+    if (error.code === 'ENOENT') return '{}';
+    throw error;
+  });
+  const { subsetLabels } = JSON.parse(previousCatalog);
   await writeFile(
-    join(root, 'catalog.json'),
-    `${JSON.stringify({ version: 1, fonts: catalog }, null, 2)}\n`,
+    catalogPath,
+    `${JSON.stringify({ version: 1, subsetLabels, fonts: catalog }, null, 2)}\n`,
     'utf8',
   );
   console.log(`Generated ${generated} sample image(s).`);

@@ -232,7 +232,13 @@ async function main(): Promise<void> {
     }
   }
 
-  await writeFile(join(outputRoot, 'catalog.json'), `${JSON.stringify({ v: 1, fonts: catalog })}\n`);
+  const catalogPath = join(outputRoot, 'catalog.json');
+  const previousCatalog = await readFile(catalogPath, 'utf8').catch((error) => {
+    if (error.code === 'ENOENT') return '{}';
+    throw error;
+  });
+  const { subsetLabels } = JSON.parse(previousCatalog);
+  await writeFile(catalogPath, `${JSON.stringify({ v: 1, subsetLabels, fonts: catalog })}\n`);
   console.log(`Wrote ${catalog.length} font records.`);
 }
 
