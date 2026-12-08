@@ -157,256 +157,124 @@
       "name": "Scenery",
       "items": [
         {
-          "id": "abstract_paper_wash",
-          "name": "abstract_paper_wash",
-          "file": "scenery/abstract_paper_wash.webp",
-          "preview": "scenery/abstract_paper_wash_small.webp"
+          "id": "texture_aged_edges",
+          "name": "texture_aged_edges",
+          "file": "scenery/texture_aged_edges.webp",
+          "preview": "scenery/texture_aged_edges.webp"
         },
         {
-          "id": "autumn_park",
-          "name": "autumn_park",
-          "file": "scenery/autumn_park.webp",
-          "preview": "scenery/autumn_park_small.webp"
+          "id": "texture_ink_wash",
+          "name": "texture_ink_wash",
+          "file": "scenery/texture_ink_wash.webp",
+          "preview": "scenery/texture_ink_wash.webp"
         },
         {
-          "id": "black_hole_glow",
-          "name": "black_hole_glow",
-          "file": "scenery/black_hole_glow.webp",
-          "preview": "scenery/black_hole_glow_small.webp"
+          "id": "texture_tea_stains",
+          "name": "texture_tea_stains",
+          "file": "scenery/texture_tea_stains.webp",
+          "preview": "scenery/texture_tea_stains.webp"
         },
         {
-          "id": "calm_beach",
-          "name": "calm_beach",
-          "file": "scenery/calm_beach.webp",
-          "preview": "scenery/calm_beach_small.webp"
+          "id": "texture_charcoal",
+          "name": "texture_charcoal",
+          "file": "scenery/texture_charcoal.webp",
+          "preview": "scenery/texture_charcoal.webp"
         },
         {
-          "id": "canyon_light",
-          "name": "canyon_light",
-          "file": "scenery/canyon_light.webp",
-          "preview": "scenery/canyon_light_small.webp"
+          "id": "texture_worn_corners",
+          "name": "texture_worn_corners",
+          "file": "scenery/texture_worn_corners.webp",
+          "preview": "scenery/texture_worn_corners.webp"
         },
         {
-          "id": "cosmic_dust",
-          "name": "cosmic_dust",
-          "file": "scenery/cosmic_dust.webp",
-          "preview": "scenery/cosmic_dust_small.webp"
+          "id": "texture_folded_paper",
+          "name": "texture_folded_paper",
+          "file": "scenery/texture_folded_paper.webp",
+          "preview": "scenery/texture_folded_paper.webp"
         },
         {
-          "id": "deep_space_blue",
-          "name": "deep_space_blue",
-          "file": "scenery/deep_space_blue.webp",
-          "preview": "scenery/deep_space_blue_small.webp"
+          "id": "texture_weathered_plaster",
+          "name": "texture_weathered_plaster",
+          "file": "scenery/texture_weathered_plaster.webp",
+          "preview": "scenery/texture_weathered_plaster.webp"
         },
         {
-          "id": "desert_dunes",
-          "name": "desert_dunes",
-          "file": "scenery/desert_dunes.webp",
-          "preview": "scenery/desert_dunes_small.webp"
+          "id": "texture_mineral_wash",
+          "name": "texture_mineral_wash",
+          "file": "scenery/texture_mineral_wash.webp",
+          "preview": "scenery/texture_mineral_wash.webp"
         },
         {
-          "id": "distant_hills",
-          "name": "distant_hills",
-          "file": "scenery/distant_hills.webp",
-          "preview": "scenery/distant_hills_small.webp"
+          "id": "texture_foxed_paper",
+          "name": "texture_foxed_paper",
+          "file": "scenery/texture_foxed_paper.webp",
+          "preview": "scenery/texture_foxed_paper.webp"
         },
         {
-          "id": "earth_from_space",
-          "name": "earth_from_space",
-          "file": "scenery/earth_from_space.webp",
-          "preview": "scenery/earth_from_space_small.webp"
+          "id": "texture_faded_watermarks",
+          "name": "texture_faded_watermarks",
+          "file": "scenery/texture_faded_watermarks.webp",
+          "preview": "scenery/texture_faded_watermarks.webp"
         },
         {
-          "id": "glass_window_light",
-          "name": "glass_window_light",
-          "file": "scenery/glass_window_light.webp",
-          "preview": "scenery/glass_window_light_small.webp"
+          "id": "texture_water_ring",
+          "name": "texture_water_ring",
+          "file": "scenery/texture_water_ring.webp",
+          "preview": "scenery/texture_water_ring.webp"
         },
         {
-          "id": "golden_archway",
-          "name": "golden_archway",
-          "file": "scenery/golden_archway.webp",
-          "preview": "scenery/golden_archway_small.webp"
+          "id": "texture_dry_brush",
+          "name": "texture_dry_brush",
+          "file": "scenery/texture_dry_brush.webp",
+          "preview": "scenery/texture_dry_brush.webp"
         },
         {
-          "id": "ice_field",
-          "name": "ice_field",
-          "file": "scenery/ice_field.webp",
-          "preview": "scenery/ice_field_small.webp"
+          "id": "texture_pressed_fibers",
+          "name": "texture_pressed_fibers",
+          "file": "scenery/texture_pressed_fibers.webp",
+          "preview": "scenery/texture_pressed_fibers.webp"
         },
         {
-          "id": "ink_wash_landscape",
-          "name": "ink_wash_landscape",
-          "file": "scenery/ink_wash_landscape.webp",
-          "preview": "scenery/ink_wash_landscape_small.webp"
+          "id": "texture_abraded_surface",
+          "name": "texture_abraded_surface",
+          "file": "scenery/texture_abraded_surface.webp",
+          "preview": "scenery/texture_abraded_surface.webp"
         },
         {
-          "id": "lake_reflection",
-          "name": "lake_reflection",
-          "file": "scenery/lake_reflection.webp",
-          "preview": "scenery/lake_reflection_small.webp"
+          "id": "texture_diffused_ink",
+          "name": "texture_diffused_ink",
+          "file": "scenery/texture_diffused_ink.webp",
+          "preview": "scenery/texture_diffused_ink.webp"
         },
         {
-          "id": "light_rain_forest",
-          "name": "light_rain_forest",
-          "file": "scenery/light_rain_forest.webp",
-          "preview": "scenery/light_rain_forest_small.webp"
+          "id": "texture_cotton_rag",
+          "name": "texture_cotton_rag",
+          "file": "scenery/texture_cotton_rag.webp",
+          "preview": "scenery/texture_cotton_rag.webp"
         },
         {
-          "id": "meteor_trail",
-          "name": "meteor_trail",
-          "file": "scenery/meteor_trail.webp",
-          "preview": "scenery/meteor_trail_small.webp"
+          "id": "texture_mulberry_paper",
+          "name": "texture_mulberry_paper",
+          "file": "scenery/texture_mulberry_paper.webp",
+          "preview": "scenery/texture_mulberry_paper.webp"
         },
         {
-          "id": "milky_way_valley",
-          "name": "milky_way_valley",
-          "file": "scenery/milky_way_valley.webp",
-          "preview": "scenery/milky_way_valley_small.webp"
+          "id": "texture_pulp_paper",
+          "name": "texture_pulp_paper",
+          "file": "scenery/texture_pulp_paper.webp",
+          "preview": "scenery/texture_pulp_paper.webp"
         },
         {
-          "id": "minimal_room",
-          "name": "minimal_room",
-          "file": "scenery/minimal_room.webp",
-          "preview": "scenery/minimal_room_small.webp"
+          "id": "texture_laid_paper",
+          "name": "texture_laid_paper",
+          "file": "scenery/texture_laid_paper.webp",
+          "preview": "scenery/texture_laid_paper.webp"
         },
         {
-          "id": "misty_mountain",
-          "name": "misty_mountain",
-          "file": "scenery/misty_mountain.webp",
-          "preview": "scenery/misty_mountain_small.webp"
-        },
-        {
-          "id": "moon_and_stars",
-          "name": "moon_and_stars",
-          "file": "scenery/moon_and_stars.webp",
-          "preview": "scenery/moon_and_stars_small.webp"
-        },
-        {
-          "id": "morning_sea",
-          "name": "morning_sea",
-          "file": "scenery/morning_sea.webp",
-          "preview": "scenery/morning_sea_small.webp"
-        },
-        {
-          "id": "old_stone_wall",
-          "name": "old_stone_wall",
-          "file": "scenery/old_stone_wall.webp",
-          "preview": "scenery/old_stone_wall_small.webp"
-        },
-        {
-          "id": "pastel_sunset",
-          "name": "pastel_sunset",
-          "file": "scenery/pastel_sunset.webp",
-          "preview": "scenery/pastel_sunset_small.webp"
-        },
-        {
-          "id": "planet_horizon",
-          "name": "planet_horizon",
-          "file": "scenery/planet_horizon.webp",
-          "preview": "scenery/planet_horizon_small.webp"
-        },
-        {
-          "id": "purple_galaxy",
-          "name": "purple_galaxy",
-          "file": "scenery/purple_galaxy.webp",
-          "preview": "scenery/purple_galaxy_small.webp"
-        },
-        {
-          "id": "quiet_forest",
-          "name": "quiet_forest",
-          "file": "scenery/quiet_forest.webp",
-          "preview": "scenery/quiet_forest_small.webp"
-        },
-        {
-          "id": "quiet_river",
-          "name": "quiet_river",
-          "file": "scenery/quiet_river.webp",
-          "preview": "scenery/quiet_river_small.webp"
-        },
-        {
-          "id": "quiet_starry_sky",
-          "name": "quiet_starry_sky",
-          "file": "scenery/quiet_starry_sky.webp",
-          "preview": "scenery/quiet_starry_sky_small.webp"
-        },
-        {
-          "id": "quiet_village",
-          "name": "quiet_village",
-          "file": "scenery/quiet_village.webp",
-          "preview": "scenery/quiet_village_small.webp"
-        },
-        {
-          "id": "rain_shadow",
-          "name": "rain_shadow",
-          "file": "scenery/rain_shadow.webp",
-          "preview": "scenery/rain_shadow_small.webp"
-        },
-        {
-          "id": "rice_field",
-          "name": "rice_field",
-          "file": "scenery/rice_field.webp",
-          "preview": "scenery/rice_field_small.webp"
-        },
-        {
-          "id": "saturn_shadow",
-          "name": "saturn_shadow",
-          "file": "scenery/saturn_shadow.webp",
-          "preview": "scenery/saturn_shadow_small.webp"
-        },
-        {
-          "id": "snow_mountain_mist",
-          "name": "snow_mountain_mist",
-          "file": "scenery/snow_mountain_mist.webp",
-          "preview": "scenery/snow_mountain_mist_small.webp"
-        },
-        {
-          "id": "soft_cloud_sky",
-          "name": "soft_cloud_sky",
-          "file": "scenery/soft_cloud_sky.webp",
-          "preview": "scenery/soft_cloud_sky_small.webp"
-        },
-        {
-          "id": "soft_color_gradient",
-          "name": "soft_color_gradient",
-          "file": "scenery/soft_color_gradient.webp",
-          "preview": "scenery/soft_color_gradient_small.webp"
-        },
-        {
-          "id": "soft_nebula",
-          "name": "soft_nebula",
-          "file": "scenery/soft_nebula.webp",
-          "preview": "scenery/soft_nebula_small.webp"
-        },
-        {
-          "id": "spring_garden",
-          "name": "spring_garden",
-          "file": "scenery/spring_garden.webp",
-          "preview": "scenery/spring_garden_small.webp"
-        },
-        {
-          "id": "sunlit_meadow",
-          "name": "sunlit_meadow",
-          "file": "scenery/sunlit_meadow.webp",
-          "preview": "scenery/sunlit_meadow_small.webp"
-        },
-        {
-          "id": "volcanic_landscape",
-          "name": "volcanic_landscape",
-          "file": "scenery/volcanic_landscape.webp",
-          "preview": "scenery/volcanic_landscape_small.webp"
-        },
-        {
-          "id": "waterfall_mist",
-          "name": "waterfall_mist",
-          "file": "scenery/waterfall_mist.webp",
-          "preview": "scenery/waterfall_mist_small.webp"
-        },
-        {
-          "id": "wooden_attic",
-          "name": "wooden_attic",
-          "file": "scenery/wooden_attic.webp",
-          "preview": "scenery/wooden_attic_small.webp"
+          "id": "texture_soft_fold_paper",
+          "name": "texture_soft_fold_paper",
+          "file": "scenery/texture_soft_fold_paper.webp",
+          "preview": "scenery/texture_soft_fold_paper.webp"
         }
       ]
     },
