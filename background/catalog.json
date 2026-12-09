@@ -275,6 +275,126 @@
           "name": "texture_soft_fold_paper",
           "file": "scenery/texture_soft_fold_paper.webp",
           "preview": "scenery/texture_soft_fold_paper.webp"
+        },
+        {
+          "id": "pattern_basket_weave",
+          "name": "pattern_basket_weave",
+          "file": "scenery/pattern_basket_weave.webp",
+          "preview": "scenery/pattern_basket_weave.webp"
+        },
+        {
+          "id": "pattern_beaded_rings",
+          "name": "pattern_beaded_rings",
+          "file": "scenery/pattern_beaded_rings.webp",
+          "preview": "scenery/pattern_beaded_rings.webp"
+        },
+        {
+          "id": "pattern_checkerboard",
+          "name": "pattern_checkerboard",
+          "file": "scenery/pattern_checkerboard.webp",
+          "preview": "scenery/pattern_checkerboard.webp"
+        },
+        {
+          "id": "pattern_diagonal_stripe",
+          "name": "pattern_diagonal_stripe",
+          "file": "scenery/pattern_diagonal_stripe.webp",
+          "preview": "scenery/pattern_diagonal_stripe.webp"
+        },
+        {
+          "id": "pattern_diamond_star",
+          "name": "pattern_diamond_star",
+          "file": "scenery/pattern_diamond_star.webp",
+          "preview": "scenery/pattern_diamond_star.webp"
+        },
+        {
+          "id": "pattern_fine_grid",
+          "name": "pattern_fine_grid",
+          "file": "scenery/pattern_fine_grid.webp",
+          "preview": "scenery/pattern_fine_grid.webp"
+        },
+        {
+          "id": "pattern_flower_outline",
+          "name": "pattern_flower_outline",
+          "file": "scenery/pattern_flower_outline.webp",
+          "preview": "scenery/pattern_flower_outline.webp"
+        },
+        {
+          "id": "pattern_gingham",
+          "name": "pattern_gingham",
+          "file": "scenery/pattern_gingham.webp",
+          "preview": "scenery/pattern_gingham.webp"
+        },
+        {
+          "id": "pattern_herringbone",
+          "name": "pattern_herringbone",
+          "file": "scenery/pattern_herringbone.webp",
+          "preview": "scenery/pattern_herringbone.webp"
+        },
+        {
+          "id": "pattern_honeycomb",
+          "name": "pattern_honeycomb",
+          "file": "scenery/pattern_honeycomb.webp",
+          "preview": "scenery/pattern_honeycomb.webp"
+        },
+        {
+          "id": "pattern_linen",
+          "name": "pattern_linen",
+          "file": "scenery/pattern_linen.webp",
+          "preview": "scenery/pattern_linen.webp"
+        },
+        {
+          "id": "pattern_linked_circles",
+          "name": "pattern_linked_circles",
+          "file": "scenery/pattern_linked_circles.webp",
+          "preview": "scenery/pattern_linked_circles.webp"
+        },
+        {
+          "id": "pattern_plus_grid",
+          "name": "pattern_plus_grid",
+          "file": "scenery/pattern_plus_grid.webp",
+          "preview": "scenery/pattern_plus_grid.webp"
+        },
+        {
+          "id": "pattern_polka_dot",
+          "name": "pattern_polka_dot",
+          "file": "scenery/pattern_polka_dot.webp",
+          "preview": "scenery/pattern_polka_dot.webp"
+        },
+        {
+          "id": "pattern_rice_stitch",
+          "name": "pattern_rice_stitch",
+          "file": "scenery/pattern_rice_stitch.webp",
+          "preview": "scenery/pattern_rice_stitch.webp"
+        },
+        {
+          "id": "pattern_scallops",
+          "name": "pattern_scallops",
+          "file": "scenery/pattern_scallops.webp",
+          "preview": "scenery/pattern_scallops.webp"
+        },
+        {
+          "id": "pattern_seed_stitch",
+          "name": "pattern_seed_stitch",
+          "file": "scenery/pattern_seed_stitch.webp",
+          "preview": "scenery/pattern_seed_stitch.webp"
+        },
+        {
+          "id": "pattern_seigaiha",
+          "name": "pattern_seigaiha",
+          "file": "scenery/pattern_seigaiha.webp",
+          "preview": "scenery/pattern_seigaiha.webp"
+        },
+        {
+          "id": "pattern_sine_wave",
+          "name": "pattern_sine_wave",
+          "file": "scenery/pattern_sine_wave.webp",
+          "preview": "scenery/pattern_sine_wave.webp"
+        },
+        {
+          "id": "pattern_stepped_diagonal",
+          "name": "pattern_stepped_diagonal",
+          "file": "scenery/pattern_stepped_diagonal.webp",
+          "preview": "scenery/pattern_stepped_diagonal.webp"
         }
       ]
     },
